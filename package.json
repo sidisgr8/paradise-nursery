@@ -1,0 +1,1 @@
+{"name":"paradise-nursery","version":"1.0.0","private":true,"scripts":{"build":"esbuild App.jsx --bundle --minify --outfile=dist/shop.js"},"dependencies":{"react":"^18.3.1","react-dom":"^18.3.1","react-redux":"^9.3.0","@reduxjs/toolkit":"^2.11.0"},"devDependencies":{"esbuild":"^0.28.0"}}
